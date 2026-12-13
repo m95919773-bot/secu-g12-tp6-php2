@@ -1,0 +1,38 @@
+/* ===== style.css : feuille de style de la mini-application ===== */
+body { font-family: Arial, Helvetica, sans-serif; background: #f4f6f8; margin: 0; padding: 30px; }
+
+/* Carte blanche qui contient la page */
+.container { max-width: 800px; margin: 0 auto; background: #fff; border: 1px solid #ddd; }
+
+/* Tableau des personnes */
+table { width: 100%; border-collapse: collapse; }
+thead th { background: #007bbd; color: #fff; padding: 12px; text-align: left; }
+
+/* Lignes de données (classe row) et colonnes (classes col_*) imposées par le TP */
+.row td { padding: 12px; border-bottom: 1px solid #e3e3e3; font-size: 14px; }
+.col_number  { width: 60px; text-align: center; }
+.col_text    { text-align: left; }
+.col_chkbox  { width: 60px; text-align: center; }
+thead th:first-child, thead th:nth-child(4), thead th:nth-child(5) { text-align: center; }
+
+/* Résumé sous le tableau : nombre de lignes (p1) et total des points (p3) */
+.summary { display: flex; justify-content: space-between; background: #efefef;
+           padding: 12px; font-size: 14px; border-bottom: 1px solid #ddd; }
+
+/* Barre de boutons */
+.actions { text-align: right; padding: 15px; }
+.btn { display: inline-block; padding: 7px 10px; color: #fff; font-weight: bold; font-size: 13px;
+       text-decoration: none; border: none; cursor: pointer; margin-left: 4px; font-family: inherit; }
+.btn-console { background: #bf8f00; }
+.btn-delete  { background: #ff0000; }
+.btn-update  { background: #000000; }
+.btn-add     { background: #00b300; }
+.btn-blue    { background: #0070c0; padding: 10px 24px; font-size: 15px; }
+
+/* Formulaires */
+form { padding: 25px; }
+form label { display: inline-block; width: 80px; }
+form input[type=text], form input[type=number] { padding: 6px; width: 260px; margin-bottom: 15px; }
+
+/* Page JSON (dataJson.php) */
+.json { padding: 20px; font-family: "Times New Roman", serif; word-break: break-word; }
