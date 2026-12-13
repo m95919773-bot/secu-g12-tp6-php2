@@ -6,8 +6,8 @@ session_start();
 
 // Déclaration du tableau associatif $persons 
 // Attributs : nom, prenom, points. Déclaré ici UNE SEULE FOIS : ensuite il vit dans la session.
-if (!isset($_SESSION["persons"])) {                       // condition (voir cours PHP, slide 67)
-    $_SESSION["persons"] = [                              // stockage en session (cours PHP, slides 118-125)
+if (!isset($_SESSION["persons"])) {                       // condition )
+    $_SESSION["persons"] = [                              // stockage en session 
         ["nom" => "nom1", "prenom" => "prenom1", "points" => 5],
         ["nom" => "nom2", "prenom" => "prenom2", "points" => 10],
         ["nom" => "nom3", "prenom" => "prenom3", "points" => 15],
