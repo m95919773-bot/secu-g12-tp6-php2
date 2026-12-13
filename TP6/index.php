@@ -60,7 +60,7 @@ foreach ($persons as $person) {
       <span id="p3">Total point(s)= <?= $points ?></span>
     </div>
 
-    <!-- Boutons : chacun mène à une page du schéma (énoncé TP6, slides 8-10) -->
+    <!-- Boutons : chacun mène à une page du schéma  -->
     <div class="actions">
       <a class="btn btn-console" href="dataJson.php">Console Tableau</a>
       <a class="btn btn-delete"  href="formDelete.php">Supprimer</a>
