@@ -15,6 +15,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $_SESSION["persons"][] = ["nom" => $nom, "prenom" => $prenom, "points" => $points];
 }
 
-// Redirection vers index.php (énoncé TP6, slide 8)
+// Redirection vers index.php 
 header("Location: index.php");
 exit;
